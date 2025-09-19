@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* For Webkit browsers (Chrome, Safari) */
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* For Firefox */
+.hide-scrollbar {
+    scrollbar-width: none; /* Firefox */
+}
+
